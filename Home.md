@@ -33,7 +33,7 @@ apktoolのバージョンだけ注意です。
 -  `com.tscsoft.naroureader.utils.ReverseDebug` に定義した d メソッド(ログ)とか trace メソッド(スタックトレース)をインジェクションしてログから処理を追う
   * 私は Android Studio のエミュレータと Log ツール使ってます
 
-### 動作解析中時にログやスタックトレースを取っていた例
+### 動作解析時にログやスタックトレースを取っていた例
 ```diff
 --- dec/origin2/smali_classes2/com/tscsoft/naroureader/utils/UpdateManager.smali	2024-02-11 23:02:36.020336145 +0900
 +++ dec/origin/smali_classes2/com/tscsoft/naroureader/utils/UpdateManager.smali	2024-02-13 00:07:24.187959781 +0900
